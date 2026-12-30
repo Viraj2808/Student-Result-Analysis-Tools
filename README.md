@@ -5,3 +5,8 @@ Viraj Shinde
 Kaushal Agam
 Prem Kadam
 Tools used- GitHub, Jupyter notebook, PostgreSQL, Python, HTML, Windows 11 Home
+
+Stackholder-
+•Admin
+Role: System administrator 
+Responsibility:
